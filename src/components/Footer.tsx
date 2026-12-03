@@ -41,6 +41,11 @@ export default function Footer() {
                   Home
                 </Link>
               </li>
+              <li>
+                <Link to="/privacy-policy" className="font-body text-[14px] text-[#4A463D] hover:text-[#FF4D00]">
+                  Privacy Policy
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -10,6 +10,7 @@ import WorkPage from './pages/Work'
 import AboutPage from './pages/About'
 import BlogPage from './pages/Blog'
 import ContactPage from './pages/Contact'
+import PrivacyPolicyPage from './pages/PrivacyPolicy'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -45,6 +46,7 @@ export default function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="*" element={<HomePage />} />
         </Route>
       </Routes>
